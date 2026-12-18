@@ -2,7 +2,7 @@ defmodule AppleIntentsJido.MixProject do
   use Mix.Project
 
   @version "0.1.2"
-  @source_url "https://github.com/dl-alexandre/apple_intents"
+  @source_url "https://github.com/dl-alexandre/apple_intents_jido"
 
   def project do
     [
