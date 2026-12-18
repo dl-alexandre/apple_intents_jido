@@ -46,7 +46,5 @@ Callback params: `intent_id`, `request_id`, `approved`, `parameters`.
 
 ## Publishing
 
-Both packages ship at **v0.1.0** from this monorepo:
-
-1. `cd apple_intents && mix hex.publish`
-2. `cd apple_intents_jido && mix hex.publish` (depends on `apple_intents ~> 0.1.0`)
+Release `apple_intents` 0.1.2 first, then `apple_intents_jido` 0.1.2.
+The adapter's `~> 0.1.0` requirement allows the new core patch.

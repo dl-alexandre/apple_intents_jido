@@ -4,14 +4,14 @@ Server-side [App Intents](https://developer.apple.com/documentation/appintents) 
 
 | Package | Hex | Role |
 |---------|-----|------|
-| [apple_intents](https://hex.pm/packages/apple_intents) | `{:apple_intents, "~> 0.1.0"}` | Framework-agnostic core — JWS, handlers, delegation, approval |
-| **`apple_intents_jido`** (this package) | `{:apple_intents_jido, "~> 0.1.0"}` | Optional Jido bridge — `Jido.Exec` orchestration |
+| [apple_intents](https://hex.pm/packages/apple_intents) | `{:apple_intents, "~> 0.1.2"}` | Framework-agnostic core — JWS, handlers, delegation, approval |
+| **`apple_intents_jido`** (this package) | `{:apple_intents_jido, "~> 0.1.2"}` | Optional Jido bridge — `Jido.Exec` orchestration |
 
 ## Quick start (core only)
 
 ```elixir
 # mix.exs
-{:apple_intents, "~> 0.1.0"}
+{:apple_intents, "~> 0.1.2"}
 ```
 
 ```elixir
@@ -43,8 +43,8 @@ See [`docs/GUIDE.md`](docs/GUIDE.md) for the full flow (JWS → dispatch → orc
 ```elixir
 def deps do
   [
-    {:apple_intents, "~> 0.1.0"},
-    {:apple_intents_jido, "~> 0.1.0"},
+    {:apple_intents, "~> 0.1.2"},
+    {:apple_intents_jido, "~> 0.1.2"},
     {:jido_action, "~> 2.2"}  # in your host app
   ]
 end
