@@ -29,6 +29,16 @@ defmodule AppleIntentsJido.MixProject do
   defp deps do
     [
       apple_intents_dep(),
+      # The published apple_intents releases still accept older transitive versions.
+      # Keep these bounds until the minimum supported core release enforces them.
+      {:jose, ">= 1.11.13 and < 2.0.0", runtime: false},
+      {:req, ">= 0.6.1 and < 1.0.0", runtime: false},
+      {:plug, ">= 1.20.4 and < 2.0.0", runtime: false},
+      {:ecto, ">= 3.14.3 and < 4.0.0", runtime: false},
+      {:mint, "~> 1.12", runtime: false},
+      {:hpax, ">= 1.1.1 and < 2.0.0", runtime: false},
+      {:decimal, ">= 3.1.2 and < 4.0.0", runtime: false},
+      {:plug_crypto, ">= 2.2.1 and < 3.0.0", runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
       {:ex_doc, "~> 0.34", only: :dev, runtime: false}

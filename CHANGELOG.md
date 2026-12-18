@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Security
+
+- Require patched versions of the transitive dependencies used by the published Apple Intents core.
+
 ## 0.1.1 — 2026-06-10
 
 ### Changed
